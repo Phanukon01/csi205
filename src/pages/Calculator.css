@@ -1,0 +1,87 @@
+/* Calculator.css */
+* {
+    font-family: cursive;
+    font-size: xx-large;
+}
+
+/* .calculator-page {
+    padding: 2rem;
+    min-height: 50vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+} */
+
+.student {
+    text-align: center;
+    color: white;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.cal-container {
+    margin: 1rem auto;
+    width: fit-content;
+    border: 3px solid black;
+    padding: 0.5rem;
+    border-radius: 20px;
+    background-color: lightcyan;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.cal-screen {
+    background-color: rgb(202, 202, 202);
+    text-align: right;
+    padding: 0.5rem;
+    border-radius: 10px;
+    border: 2px solid #000;
+    margin-bottom: 1rem;
+    min-height: 1.5em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cal-btn {
+    width: 2rem;
+    height: 2rem;
+    margin: 0.2rem 0.1rem;
+    border-radius: 10px;
+    border: 2px solid rgb(94, 94, 94);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.cal-btn:hover:not(:disabled) {
+    transform: scale(1.05);
+}
+
+.cal-btn:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+.cal-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.cal-btn-green {
+    background-color: rgb(132, 212, 132);
+}
+
+.cal-btn-blue {
+    background-color: lightskyblue;
+}
+
+.cal-btn-red {
+    background-color: lightcoral;
+}
+
+.cal-btn-orange {
+    background-color: lightsalmon;
+}
+
+.cal-btn-orange:hover {
+    background-color: rgb(255, 160, 122);
+}

@@ -1,0 +1,81 @@
+/* Animation.css */
+.animation-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 2rem;
+}
+
+.anim-container {
+    margin: auto;
+    /* border: 3px solid black; */
+    width: fit-content;
+    padding: 1rem;
+    border-radius: 1rem;
+    background: white;
+}
+
+.anim-field {
+    border: 2px solid black;
+    border-radius: 1rem;
+    width: 750px;
+    height: 500px;
+    background-position: center;
+    margin: auto;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.anim-ball {
+    background-color: rgb(255, 255, 255);
+    border: 2px solid black;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation: spin 2s linear infinite;
+    transition: background-image 0.3s ease;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.anim-control {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.anim-control button {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.student-name {
+    text-align: center;
+    margin-top: 1rem;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .anim-field {
+        width: 100%;
+        max-width: 600px;
+        height: 400px;
+    }
+}
